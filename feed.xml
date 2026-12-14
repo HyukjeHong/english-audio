@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"><channel>
+<title>오야지 영어</title><link>https://hyukjehong.github.io/english-audio/</link><language>ko</language>
+<description>오야지 전용 영어 듣기·문법 오디오</description><itunes:block>Yes</itunes:block>
+<item><title>문법노트 UNIT 1-2 · 품사, 구와 절, 문장 성분</title><description>그래머존 중등 필수 UNIT 1-2 노트 그대로 읽기.</description>
+<enclosure url="https://hyukjehong.github.io/english-audio/audio/grammar-unit01-02.mp3" length="4317980" type="audio/mpeg"/><guid isPermaLink="false">grammar-unit01-02.mp3</guid>
+<pubDate>Tue, 15 Dec 2026 06:40:00 +0900</pubDate><itunes:duration>269</itunes:duration></item>
+<item><title>영어듣기 복습편 (1-6주차 단어만, 31분)</title><description>1~6주차에 외운 단어만 쓴 대화 8부. 안 배운 단어 0개.</description>
+<enclosure url="https://hyukjehong.github.io/english-audio/audio/listening-review-w1-6.mp3" length="14675458" type="audio/mpeg"/><guid isPermaLink="false">listening-review-w1-6.mp3</guid>
+<pubDate>Mon, 14 Dec 2026 21:00:00 +0900</pubDate><itunes:duration>1834</itunes:duration></item>
+</channel></rss>

@@ -1,5 +1,5 @@
 import json, os, subprocess, email.utils, datetime, html
-BASE="https://hyukjehong.github.io/english-audio"
+BASE="https://raw.githubusercontent.com/HyukjeHong/english-audio/main"
 eps=json.load(open("episodes.json"))
 items=[]
 for e in sorted(eps,key=lambda x:x["date"],reverse=True):
